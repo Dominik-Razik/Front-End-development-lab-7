@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Shrek App
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -12,9 +12,25 @@
       <ion-title size="large">Blank</ion-title>
     </ion-toolbar>
   </ion-header>
-
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+<!-- Old display for movie without Card
+  <ul>
+    
+    @for (movie of movies; track movie) {
+      <li>
+        <p>{{movie.Title}}</p>
+        <img src="{{movie.Poster}}">
+        <p>{{movie.Year}}</p>
+      </li>
+    }
+  </ul>
+-->
+  @for (movie of movies; track movie) { <!-- Gets movies from home.page.ts -->
+<ion-card> <!-- Ion card imported from ts file-->
+  <img alt="Shrek Movie" src="{{movie.Poster}}" />
+  <ion-card-header> <!-- Gets the information and puts in on card -->
+    <ion-card-title>{{movie.Title}}</ion-card-title>
+    <ion-card-subtitle>{{movie.Year}}</ion-card-subtitle>
+  </ion-card-header>
+</ion-card>
+  }
 </ion-content>
