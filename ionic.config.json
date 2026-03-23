@@ -1,5 +1,7 @@
 {
-  "name": "ionic-app-base",
-  "integrations": {},
+  "name": "movie-app",
+  "integrations": {
+    "capacitor": {}
+  },
   "type": "angular-standalone"
 }
